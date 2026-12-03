@@ -5,9 +5,12 @@
 
 
 const productNameInput = document.getElementById('product-name');
+
 const productPriceInput = document.getElementById('product-price');
-const addProductButton = document.getElementById('add-product');
+ const addProductButton = document.getElementById('add-product');
+
 const cart = document.getElementById('cart');
+
 const totalPriceSpan = document.getElementById('total-price');
 
 

@@ -3,7 +3,7 @@
 
 ### 1. How did you dynamically create and append new elements to the DOM?
 I used JavaScript's document.createElement() method to dynamically create new HTML elements when a user adds a product to the shopping cart. 
-I created a new <li> element for each product, a <span> to display the product name and price, and a button to remove the product. 
+I created a new li element for each product, a span to display the product name and price, and a button to remove the product. 
 I also created a quantity input and a subtotal display. I used appendChild() to add these elements to the product list and display them on the webpage without refreshing the page.
 
 ### 2. What steps did you take to ensure accurate updates to the total price?
